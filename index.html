@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hey Little Cupcake</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .intro-pending::before { content: ""; position: fixed; inset: 0; z-index: 11; background: #fff; }
+    }
+  </style>
+  <script>
+    if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      document.documentElement.classList.add("intro-pending");
+      setTimeout(() => document.documentElement.classList.remove("intro-pending"), 1200);
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Leckerli+One&amp;family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=bag-colors">
+  <script defer src="script.js?v=bag-and-intro"></script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true" hidden>
+    <div class="intro-curtain"></div>
+    <div class="intro-mark">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="navbar">
+      <button class="menu-toggle icon" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-haspopup="dialog" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <details name="main-menu">
+          <summary>Shop</summary>
+          <ul class="dropdown">
+            <li><a href="https://www.heylittlecupcakeshop.uk/shop">Shop all</a></li>
+            <li><a href="https://www.heylittlecupcakeshop.uk/christmas2026">Christmas 2026</a></li>
+            <li><a href="https://www.heylittlecupcakeshop.uk/corporate-gifting">Corporate Gifting</a></li>
+            <li><a href="https://www.heylittlecupcakeshop.uk/gift-vouchers">Gift Vouchers</a></li>
+          </ul>
+        </details>
+        <details name="main-menu">
+          <summary>Events</summary>
+          <ul class="dropdown">
+            <li><a href="https://www.heylittlecupcakeshop.uk/home-1">Afternoon Tea</a></li>
+            <li><a href="https://www.heylittlecupcakeshop.uk/classes">Classes</a></li>
+            <li><a href="https://www.heylittlecupcakeshop.uk/kids-parties">Kids Parties</a></li>
+            <li><a href="https://www.heylittlecupcakeshop.uk/wedding">Weddings</a></li>
+          </ul>
+        </details>
+        <a class="nav-link" href="https://www.heylittlecupcakeshop.uk/blog-1-copy-1-1">Blog</a>
+        <a class="nav-link" href="https://www.heylittlecupcakeshop.uk/locations">Contact</a>
+      </nav>
+      <div class="brand"><img src="logo.png" alt="Hey Little Cupcake"></div>
+      <div class="utilities">
+        <span class="icon" role="img" aria-label="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>
+        </span>
+        <button class="icon bag-toggle" type="button" aria-label="Shopping bag, 0 items" aria-controls="bag-menu" aria-haspopup="dialog" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l2 12H3L5 8Zm4 2V6a3 3 0 0 1 6 0v4"/></svg>
+          <span class="bag-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <dialog class="mobile-menu" id="mobile-menu" aria-labelledby="menu-title">
+    <div class="drawer-content">
+      <div class="drawer-heading">
+        <h2 id="menu-title">Menu</h2>
+        <form method="dialog"><button type="submit" aria-label="Close menu" autofocus>×</button></form>
+      </div>
+      <div class="drawer-socials">
+        <a href="https://www.instagram.com/hlcupcake" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.facebook.com/HLCupcake/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M14 21v-8h2.7l.4-3H14V8.1c0-.9.3-1.5 1.6-1.5H17V4a19 19 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4V10H8v3h2.8v8z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@heylittlecupcakemcr?lang=en" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M14 3h3a4.5 4.5 0 0 0 4 4v3a7.5 7.5 0 0 1-4-1.4v7.1A5.3 5.3 0 1 1 11.7 10v3a2.3 2.3 0 1 0 2.3 2.3z"/></svg>
+        </a>
+        <a href="mailto:hello@heylittlecupcakeshop.uk" target="_blank" rel="noopener noreferrer" aria-label="Email Hey Little Cupcake">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="mobile-menu bag-menu" id="bag-menu" aria-labelledby="bag-title">
+    <div class="drawer-content">
+      <div class="drawer-heading">
+        <h2 id="bag-title">Your bag (0)</h2>
+        <form method="dialog"><button type="submit" aria-label="Close bag" autofocus>×</button></form>
+      </div>
+      <div class="bag-empty">
+        <h3>Your bag is empty</h3>
+        <p>You haven’t added anything yet.</p>
+      </div>
+      <div class="magnetic-area"><a class="cta" href="https://www.heylittlecupcakeshop.uk/shop">Shop Now</a></div>
+    </div>
+  </dialog>
+  <main class="hero">
+    <div class="hero-content">
+      <h1>Freshly Baked<br>Happiness</h1>
+      <div class="magnetic-area"><a class="cta" href="https://www.heylittlecupcakeshop.uk/shop">Shop Now</a></div>
+    </div>
+  </main>
+</body>
+</html>
